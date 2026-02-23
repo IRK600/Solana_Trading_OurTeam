@@ -6,9 +6,11 @@ export function StatusBadge({
   label: string;
 }) {
   const colors = {
-    ready: "bg-[var(--primary)]/15 text-[var(--primary)] border-[var(--primary)]/30",
+    ready:
+      "bg-[var(--primary)]/15 text-[var(--primary)] border-[var(--primary)]/30",
     warning: "bg-amber-500/15 text-amber-400 border-amber-500/30",
-    error: "bg-[var(--destructive)]/15 text-[var(--destructive)] border-[var(--destructive)]/30",
+    error:
+      "bg-[var(--destructive)]/15 text-[var(--destructive)] border-[var(--destructive)]/30",
   };
 
   return (
